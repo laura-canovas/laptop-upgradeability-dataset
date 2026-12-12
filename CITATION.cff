@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Laptop RAM & SSD Upgradeability Dataset"
+abstract: "Verified manufacturer specifications for 1,008 laptop models: soldered vs replaceable RAM (486 of 739 models with a known memory status, 66%, have fully soldered RAM), SSD slot counts, interfaces and form factors, each fact stored with its manufacturer source. The database skews heavily toward Lenovo business laptops (912 of 1,008 models) and does not describe the laptop market as a whole."
+type: dataset
+authors:
+  - name: "WorksTogether"
+    website: "https://www.workstogether.online/"
+date-released: 2026-12-12
+license: CC-BY-4.0
+url: "https://www.workstogether.online/research/state-of-laptop-upgrades-2026"
+keywords:
+  - laptop
+  - soldered RAM
+  - upgradeability
+  - right to repair
+  - SSD
+  - manufacturer specifications
